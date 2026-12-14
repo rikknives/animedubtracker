@@ -1,37 +1,118 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Anime Dub Tracker</title>
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%2048%2048%22%3E%3Cdefs%3E%3ClinearGradient%20id%3D%22g%22%20x1%3D%220%22%20y1%3D%220%22%20x2%3D%221%22%20y2%3D%221%22%3E%3Cstop%20offset%3D%220%22%20stop-color%3D%22%23ff2d37%22/%3E%3Cstop%20offset%3D%221%22%20stop-color%3D%22%23a80710%22/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect%20width%3D%2248%22%20height%3D%2248%22%20rx%3D%2212%22%20fill%3D%22url%28%23g%29%22/%3E%3Cpath%20d%3D%22M13%2015.5v17c0%201.5%201.6%202.4%202.9%201.6l13-8.5c1.1-.7%201.1-2.5%200-3.2l-13-8.5c-1.3-.8-2.9.1-2.9%201.6z%22%20fill%3D%22%23fff%22/%3E%3Cpath%20d%3D%22M32.5%2017.5a9.5%209.5%200%200%201%200%2013M36.5%2013.5a15%2015%200%200%201%200%2021%22%20fill%3D%22none%22%20stroke%3D%22%23fff%22%20stroke-width%3D%222.6%22%20stroke-linecap%3D%22round%22/%3E%3C/svg%3E">
+<meta name="theme-color" content="#0b0b0f">
 <style>
 *{margin:0;padding:0;box-sizing:border-box}
-body{background:#000;color:#fff;font-family:Arial,sans-serif;padding:20px}
-h1{font-size:3rem;text-align:center;background:linear-gradient(90deg,#e50914,#ff6b35);-webkit-background-clip:text;-webkit-text-fill-color:transparent;margin-bottom:10px}
-.updated{text-align:center;color:#999;margin-bottom:30px}
-.section{margin:30px 0}
-.section h2{background:#e50914;padding:15px 20px;border-radius:8px;margin-bottom:15px}
-.day{background:#1a1a1a;padding:12px 20px;margin:15px 0;border-left:4px solid #e50914;font-size:1.3rem}
-.anime{background:#141414;padding:12px 20px;margin:8px 0;border-radius:4px;display:flex;justify-content:space-between;transition:0.3s}
-.anime:hover{background:#e50914;transform:translateX(5px)}
-.ep{color:#46d369;font-weight:bold}
-.footer{text-align:center;margin-top:50px;color:#666}
-.footer a{color:#e50914;text-decoration:none}
+body{background:#0b0b0f;color:#f2f2f5;font:14px/1.4 "Segoe UI",system-ui,sans-serif}
+a{color:inherit;text-decoration:none}
+header{position:sticky;top:0;z-index:5;background:#0b0b0ff2;border-bottom:1px solid #22222c;padding:14px 32px}
+.line{display:flex;gap:14px;align-items:center;flex-wrap:wrap}
+.logo{display:flex;align-items:center;gap:10px;margin-right:10px}.logo svg{width:40px;height:40px;filter:drop-shadow(0 4px 10px #e5091455)}
+.word{display:flex;flex-direction:column;line-height:1}.name{font-size:21px;font-weight:800;letter-spacing:.5px}.name b{font-weight:300;letter-spacing:2px;margin-left:5px;color:#ff4b53}
+.tag{margin-top:5px;font-size:9.5px;letter-spacing:3.2px;text-transform:uppercase;color:#8f8f9c}
+button,input,select{font:inherit}
+.tabs button{font-weight:700;color:#aaa;background:none;border:0;border-bottom:2px solid transparent;padding:6px 10px;cursor:pointer}
+.tabs button.on{color:#fff;border-color:#e50914}
+.tools{margin-left:auto;display:flex;gap:8px}
+input,select{color:#fff;background:#17171f;border:1px solid #30303c;border-radius:8px;padding:8px 12px}
+input{width:240px}select{max-width:220px}
+.credit{margin-top:8px;color:#8f8f9c;font-size:12px}.credit b{color:#f2f2f5}.credit a{color:#ff5a62;text-decoration:underline}
+.chips{margin-top:12px;display:flex;gap:8px;flex-wrap:wrap}
+.chips button{color:#aaa;background:none;border:1px solid #30303c;border-radius:30px;padding:5px 14px;cursor:pointer}
+.chips button.on{background:#fff;color:#000;border-color:#fff;font-weight:700}
+main{padding:8px 32px 32px}
+h2{font-size:18px;margin-top:20px}h2 small{color:#8f8f9c;font-weight:400;margin-left:8px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(160px,1fr));gap:22px 16px;padding-top:14px}
+.card{min-width:0;transition:transform .2s}a.card:hover{transform:translateY(-5px)}
+.poster{position:relative;aspect-ratio:2/3;border-radius:8px;overflow:hidden;background:linear-gradient(160deg,#2a2a36,#15151c)}
+.poster img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.ph{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;text-align:center;padding:10px;color:#8a8a99;font-weight:600}
+.badge{position:absolute;border-radius:5px;padding:2px 7px;font-size:12px;font-weight:700;background:#000c}
+.dub{top:6px;left:6px;background:#e50914;letter-spacing:1px}
+.sc{top:6px;right:6px;color:#ffd35a}
+.epn{bottom:6px;left:6px}
+.bar{height:4px;background:#2c2c36;border-radius:4px;overflow:hidden;margin-top:6px}.bar i{display:block;height:100%;background:#e50914}
+.t{font-weight:600;margin-top:7px;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.m{color:#8f8f9c;font-size:12px}
+.empty{color:#8f8f9c;padding:40px 0;text-align:center}
+footer{text-align:center;color:#666;padding:20px}footer a{color:#e50914}
+@media(max-width:700px){.tabs,.chips{display:flex;flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;margin-left:-14px;margin-right:-14px;padding:0 14px}.tabs{width:calc(100% + 28px)}.tabs::-webkit-scrollbar,.chips::-webkit-scrollbar{display:none}.tabs button,.chips button{flex:none;white-space:nowrap}.chips button{padding:7px 14px}header,main{padding-left:14px;padding-right:14px}header{position:static}.tools{margin:0;width:100%}input{flex:1;width:auto;min-width:0}.grid{grid-template-columns:repeat(auto-fill,minmax(130px,1fr));gap:18px 12px}}
 </style>
 </head>
 <body>
-<h1>🎬 Anime Dub Tracker</h1>
-<div class="updated">Last updated: <span id="timestamp">Loading...</span></div>
-<div id="content">Loading data...</div>
-<div class="footer">Data from <a href="https://myanimelist.net/forum/?topicid=1692966" target="_blank">MyAnimeList Forum</a></div>
+<header>
+  <div class="line">
+    <a class="logo" href="./" aria-label="Dub Tracker home"><svg viewBox="0 0 48 48" aria-hidden="true"><defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ff2d37"/><stop offset="1" stop-color="#a80710"/></linearGradient></defs><rect width="48" height="48" rx="12" fill="url(#g)"/><path d="M13 15.5v17c0 1.5 1.6 2.4 2.9 1.6l13-8.5c1.1-.7 1.1-2.5 0-3.2l-13-8.5c-1.3-.8-2.9.1-2.9 1.6z" fill="#fff"/><path d="M32.5 17.5a9.5 9.5 0 0 1 0 13M36.5 13.5a15 15 0 0 1 0 21" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round"/></svg><span class="word"><span class="name">DUB<b>TRACKER</b></span><span class="tag">English anime dubs</span></span></a>
+    <nav class="tabs" id="tabs"></nav>
+    <div class="tools">
+      <input id="q" type="search" placeholder="Search titles" aria-label="Search titles">
+      <select id="studio" aria-label="Studio" hidden></select>
+    </div>
+  </div>
+  <p class="credit"><span id="updated"></span>Dub list from the <a href="https://myanimelist.net/forum/?topicid=1692966" target="_blank" rel="noopener">MyAnimeList dub thread</a></p>
+  <div class="chips" id="chips"></div>
+</header>
+<main id="content"><p class="empty">Loading…</p></main>
+<footer>Fan-made tracker, not affiliated with <a href="https://myanimelist.net" target="_blank" rel="noopener">MyAnimeList</a> or <a href="https://anilist.co" target="_blank" rel="noopener">AniList</a>. Covers and ratings come from them; artwork belongs to its rights holders.</footer>
 <script>
+const DAYS=['Monday','Tuesday','Wednesday','Thursday','Friday','Saturday','Sunday'];
+const TODAY=DAYS[(new Date().getDay()+6)%7];
+const TABS={airing:'Airing',upcoming:'Upcoming',released:'Released',finished:'Finished'};
+const $=id=>document.getElementById(id);
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+let items=[],tab='airing',day=TODAY,studio='';
+
+function card(x){
+  const link=/^https:\/\/myanimelist\.net\//.test(x.url||'');
+  const tag=link?'a':'div';
+  const img=/^https:\/\/(s4\.anilist\.co|cdn\.myanimelist\.net)\//.test(x.img||'');
+  const total=+x.total,pct=total?Math.min(100,100*x.ep/total):0;
+  const info=x.ep?`Ep ${x.ep} of ${total?x.total:'?'}`
+    :x.date||(x.episodes?`Episodes ${x.episodes}`:x.studio||(tab==='upcoming'?'Date to be announced':''));
+  const meta=[x.day&&(day==='All'||$('q').value.trim())?x.day.slice(0,3):'',info,x.ep?'':x.date&&x.studio,x.note].filter(Boolean).join(' · ');
+  return `<${tag} class="card" ${link?`href="${esc(x.url)}" target="_blank" rel="noopener"`:''} title="${esc(x.title)}">
+    <div class="poster"><div class="ph">${esc(x.title)}</div>${img?`<img src="${esc(x.img)}" alt="" loading="lazy" onerror="this.remove()">`:''}
+      <span class="badge dub">DUB</span>${x.score?`<span class="badge sc">★ ${Number(x.score).toFixed(1)}</span>`:''}${x.ep?`<span class="badge epn">EP ${esc(x.ep)}</span>`:''}</div>
+    ${total?`<div class="bar"><i style="width:${pct}%"></i></div>`:''}
+    <div class="t">${esc(x.title)}</div><div class="m">${esc(meta)}</div></${tag}>`;
+}
+const grid=list=>`<div class="grid">${list.map(card).join('')}</div>`;
+
+function render(){
+  const inTab=items.filter(x=>x.section===tab);
+  const scrolled=[$('tabs').scrollLeft,$('chips').scrollLeft];
+  $('tabs').innerHTML=Object.entries(TABS).map(([k,l])=>`<button data-tab="${k}" class="${tab===k?'on':''}">${l} ${items.filter(x=>x.section===k).length}</button>`).join('');
+  $('chips').innerHTML=tab==='airing'?['All',...DAYS].map(d=>`<button data-day="${d}" class="${day===d?'on':''}">${d===TODAY?d+' · today':d}</button>`).join(''):'';
+  [$('tabs').scrollLeft,$('chips').scrollLeft]=scrolled;
+  const studios=[...new Set(inTab.map(x=>x.studio).filter(Boolean))].sort();
+  $('studio').hidden=!studios.length;
+  $('studio').innerHTML='<option value="">All studios</option>'+studios.map(s=>`<option ${s===studio?'selected':''}>${esc(s)}</option>`).join('');
+  const q=$('q').value.trim().toLowerCase();
+  const list=inTab.filter(x=>x.title.toLowerCase().includes(q)&&(!studio||x.studio===studio)&&(tab!=='airing'||day==='All'||q||x.day===day));
+  const groups=[...new Set(list.map(x=>x.group))];
+  $('content').innerHTML=!list.length?'<p class="empty">No matches.</p>'
+    :tab==='upcoming'||groups.length>1?groups.map(g=>`<h2>${esc(g)}<small>${list.filter(x=>x.group===g).length}</small></h2>${grid(list.filter(x=>x.group===g))}`).join('')
+    :grid(list);
+}
+document.addEventListener('click',e=>{
+  const b=e.target.closest('button');if(!b)return;
+  if(b.dataset.tab){tab=b.dataset.tab;studio='';scrollTo(0,0)}
+  if(b.dataset.day)day=b.dataset.day;
+  render();
+});
+$('q').addEventListener('input',render);
+$('studio').addEventListener('change',e=>{studio=e.target.value;render()});
+
 fetch('data.json?v='+Date.now())
-.then(r=>r.json())
-.then(d=>{
-document.getElementById('timestamp').textContent=d.updated;
-document.getElementById('content').innerHTML=d.html;
-})
-.catch(e=>document.getElementById('content').innerHTML='<p style="text-align:center;color:#e50914">Error loading data</p>');
+  .then(r=>{if(!r.ok)throw new Error(r.status);return r.json()})
+  .then(d=>{items=d.items;if(d.updated)$('updated').innerHTML=`List updated <b>${esc(d.updated)}</b> · `;render();
+    const on=$('chips').querySelector('.on');if(on)$('chips').scrollLeft=on.offsetLeft-$('chips').offsetLeft-($('chips').clientWidth-on.offsetWidth)/2})
+  .catch(()=>$('content').innerHTML='<p class="empty">Could not load the list. Try refreshing.</p>');
 </script>
 </body>
 </html>
