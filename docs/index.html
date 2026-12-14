@@ -65,7 +65,7 @@ const TODAY=DAYS[(new Date().getDay()+6)%7];
 const TABS={airing:'Airing',upcoming:'Upcoming',released:'Released',finished:'Finished'};
 const $=id=>document.getElementById(id);
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
-let items=[],tab='airing',day=TODAY,studio='';
+let items=[],tab='airing',day='All',studio='';
 
 function card(x){
   const link=/^https:\/\/myanimelist\.net\//.test(x.url||'');

@@ -2,7 +2,7 @@
 
 <img src=".github/assets/logo.svg" alt="Dub Tracker" width="420">
 
-**See which anime have new English dub episodes today, what's coming next, and everything already dubbed.**
+**See this week's new English dub episodes, what's coming next, and everything already dubbed.**
 
 [![Live site](https://img.shields.io/badge/Live%20site-Open%20the%20tracker-e50914?style=for-the-badge)](https://rikknives.github.io/animedubtracker/)
 
@@ -18,7 +18,7 @@
 
 | | |
 | --- | --- |
-| 📅 **Today first** | Opens on the current day's dubs; any other day is one tap away |
+| 📅 **Whole week first** | Opens on all airing dubs; today or any other day is one tap away |
 | 🖼️ **Poster grid** | Cover art, DUB tag, rating, episode number and progress bar |
 | 🗂️ **Four lists** | Airing, Upcoming, Released and Finished |
 | 🔎 **Search and filter** | Search titles; filter Released and Finished by studio |
