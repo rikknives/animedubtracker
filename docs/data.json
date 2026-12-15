@@ -1,5 +1,5 @@
 {
- "updated": "December 12, 2026",
+ "updated": "December 13, 2026",
  "items": [
   {
    "section": "airing",
@@ -237,7 +237,7 @@
    "day": "Friday",
    "note": "Dub paused",
    "ep": "12",
-   "total": "?",
+   "total": "??",
    "title": "Jojo's Bizarre Adventure Part 7: STEEL BALL RUN",
    "id": 61469,
    "url": "https://myanimelist.net/anime/61469/Steel_Ball_Run__JoJo_no_Kimyou_na_Bouken",
@@ -281,7 +281,7 @@
    "section": "airing",
    "day": "Friday",
    "ep": "7",
-   "total": "?",
+   "total": "12",
    "title": "Welsh & Shedar",
    "id": 65009,
    "url": "https://myanimelist.net/anime/65009/Aoki_Denshou_Welsh___Shedar",
@@ -369,7 +369,7 @@
    "section": "airing",
    "day": "Saturday",
    "ep": "11",
-   "total": "?",
+   "total": "??",
    "title": "Ranma 1/2 Season 3",
    "id": 63801,
    "url": "https://myanimelist.net/anime/63801/Ranma_%C2%BD_2024_3rd_Season",
@@ -413,7 +413,7 @@
   {
    "section": "airing",
    "day": "Sunday",
-   "ep": "8",
+   "ep": "9",
    "total": "?",
    "title": "Ao Ashi Season 2",
    "id": 61603,
@@ -424,7 +424,7 @@
   {
    "section": "airing",
    "day": "Sunday",
-   "ep": "9",
+   "ep": "10",
    "total": "12",
    "title": "As a Reincarnated Aristocrat, I'll Use My Appraisal Skill to Rise in the World Season 3",
    "id": 60601,
@@ -435,7 +435,7 @@
   {
    "section": "airing",
    "day": "Sunday",
-   "ep": "9",
+   "ep": "10",
    "total": "12",
    "title": "Blue Box Season 2",
    "id": 61323,
@@ -446,7 +446,7 @@
   {
    "section": "airing",
    "day": "Sunday",
-   "ep": "7",
+   "ep": "8",
    "total": "12",
    "title": "Full Clearing Another World under a Goddess with Zero Believers",
    "id": 63292,
@@ -458,17 +458,6 @@
    "section": "airing",
    "day": "Sunday",
    "ep": "11",
-   "total": "12",
-   "title": "Overgeared",
-   "id": 64340,
-   "url": "https://myanimelist.net/anime/64340/Tempal__Item_no_Chikara",
-   "img": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx212888-NhyvqPt5aIuJ.jpg",
-   "score": 7.9
-  },
-  {
-   "section": "airing",
-   "day": "Sunday",
-   "ep": "10",
    "total": "13",
    "title": "Reborn as a Space Mercenary: I Woke Up Piloting the Strongest Starship!",
    "id": 60948,
@@ -479,7 +468,7 @@
   {
    "section": "airing",
    "day": "Sunday",
-   "ep": "10",
+   "ep": "11",
    "total": "12",
    "title": "TANK CHAIR",
    "id": 63751,
@@ -494,6 +483,14 @@
    "title": "TETSURYO! Meet with Tetsudou Musume",
    "img": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx199594-moYKzlfIH03U.jpg",
    "score": 6.0
+  },
+  {
+   "section": "upcoming",
+   "group": "Fall 2026",
+   "date": "December 18, 2026",
+   "title": "My Girlfriend's Friend",
+   "img": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx211877-yWQ2r7XmWvG6.jpg",
+   "score": 4.8
   },
   {
    "section": "upcoming",
@@ -2504,6 +2501,15 @@
    "url": "https://myanimelist.net/anime/60636/Bleach__Sennen_Kessen-hen_-_Kashin-tan",
    "img": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx185874-aU3e6tBT6wwA.jpg",
    "score": 8.8
+  },
+  {
+   "section": "finished",
+   "studio": "Crunchyroll",
+   "title": "Overgeared",
+   "id": 64340,
+   "url": "https://myanimelist.net/anime/64340/Tempal__Item_no_Chikara",
+   "img": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx212888-NhyvqPt5aIuJ.jpg",
+   "score": 7.9
   }
  ]
 }
