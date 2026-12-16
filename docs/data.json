@@ -1,5 +1,5 @@
 {
- "updated": "December 13, 2026",
+ "updated": "December 15, 2026",
  "items": [
   {
    "section": "airing",
@@ -15,7 +15,7 @@
   {
    "section": "airing",
    "day": "Tuesday",
-   "ep": "1163",
+   "ep": "1164",
    "total": "????",
    "title": "One Piece",
    "id": 21,
@@ -26,7 +26,7 @@
   {
    "section": "airing",
    "day": "Tuesday",
-   "ep": "4",
+   "ep": "5",
    "total": "24",
    "title": "The Classroom of a Black Cat and a Witch",
    "id": 62171,
@@ -37,7 +37,7 @@
   {
    "section": "airing",
    "day": "Tuesday",
-   "ep": "10",
+   "ep": "11",
    "total": "12",
    "title": "The Laid-Off Cheat-Granting Mage Enjoys a Second Lease on Life",
    "id": 63431,
@@ -414,7 +414,7 @@
    "section": "airing",
    "day": "Sunday",
    "ep": "9",
-   "total": "?",
+   "total": "12",
    "title": "Ao Ashi Season 2",
    "id": 61603,
    "url": "https://myanimelist.net/anime/61603/Ao_Ashi_Season_2",
@@ -528,8 +528,48 @@
   {
    "section": "upcoming",
    "group": "Winter 2027",
+   "date": "January 8, 2027",
+   "title": "BLESS",
+   "img": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx208766-FIvJRb63ztBJ.jpg"
+  },
+  {
+   "section": "upcoming",
+   "group": "Winter 2027",
+   "date": "January 9, 2027",
+   "title": "Dengeki Daisy",
+   "img": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx213052-RzCXgG576ilW.jpg"
+  },
+  {
+   "section": "upcoming",
+   "group": "Winter 2027",
+   "date": "January 9, 2027",
+   "title": "MASHLE: MAGIC AND MUSCLES The Tri-Magicathlon Divine Visionary Final Exam Arc",
+   "img": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx177704-f2TBC7j9d7ug.png"
+  },
+  {
+   "section": "upcoming",
+   "group": "Winter 2027",
+   "date": "January 10, 2027",
+   "title": "Shangri-La Frontier Season 3",
+   "img": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx189323-gHXhqIOBUY8F.jpg"
+  },
+  {
+   "section": "upcoming",
+   "group": "Winter 2027",
+   "date": "January 13, 2027",
+   "title": "The World's Finest Assassin Gets Reincarnated in Another World as an Aristocrat Season 2"
+  },
+  {
+   "section": "upcoming",
+   "group": "Winter 2027",
    "title": "Bride of the Barrier Master",
    "img": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx197619-EZYu0cg8NADa.jpg"
+  },
+  {
+   "section": "upcoming",
+   "group": "Winter 2027",
+   "title": "Because I, the True Saint, was Banished, that Country is Done For!",
+   "img": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx214461-CDL87KmAgfe8.png"
   },
   {
    "section": "upcoming",
@@ -540,19 +580,94 @@
   {
    "section": "upcoming",
    "group": "Winter 2027",
+   "title": "I Got a Cheat Skill in Another World and Became Unrivaled in The Real World, Too 2nd Season",
+   "img": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx209980-CTTwiweBKBS2.png"
+  },
+  {
+   "section": "upcoming",
+   "group": "Winter 2027",
+   "title": "Lord of Mysteries Season 2",
+   "img": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx206874-dGqGJ00CHk7Q.png"
+  },
+  {
+   "section": "upcoming",
+   "group": "Winter 2027",
+   "title": "Magical Buffs: The Support Caster is Stronger Than He Realized!",
+   "img": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx209661-RHN7Jp3VPdFV.jpg"
+  },
+  {
+   "section": "upcoming",
+   "group": "Winter 2027",
+   "title": "MARRIAGETOXIN Season 2"
+  },
+  {
+   "section": "upcoming",
+   "group": "Winter 2027",
+   "title": "Medaka Kuroiwa is Impervious to My Charms Season 2",
+   "img": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx188892-Ri32v0CZDL3z.png"
+  },
+  {
+   "section": "upcoming",
+   "group": "Winter 2027",
+   "title": "Multi-mind Mayhem"
+  },
+  {
+   "section": "upcoming",
+   "group": "Winter 2027",
    "title": "MURCIÉLAGO"
   },
   {
    "section": "upcoming",
    "group": "Winter 2027",
-   "title": "MASHLE: MAGIC AND MUSCLES Season 3",
-   "img": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx177704-f2TBC7j9d7ug.png"
+   "title": "Otherworldly Munchkin: Let's Speedrun the Dungeon with Only 1 HP!",
+   "img": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx183960-Hgd9AMxsOyPa.jpg"
   },
   {
    "section": "upcoming",
    "group": "Winter 2027",
    "title": "Sakamoto Days Season 2",
    "img": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx204363-MtBgHE8uhEpJ.jpg"
+  },
+  {
+   "section": "upcoming",
+   "group": "Winter 2027",
+   "title": "Sekiro: No Defeat",
+   "img": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx197620-COEsbB1otIdR.png"
+  },
+  {
+   "section": "upcoming",
+   "group": "Winter 2027",
+   "title": "Spice and Wolf: MERCHANT MEETS THE WISE WOLF Season 2"
+  },
+  {
+   "section": "upcoming",
+   "group": "Winter 2027",
+   "title": "SSS-Class Revival Hunter",
+   "img": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx216624-ZgSowlLTtu3G.png"
+  },
+  {
+   "section": "upcoming",
+   "group": "Winter 2027",
+   "title": "The Eternal Fool's Words of Wisdom: A Pawsitively Fantastic Adventure",
+   "img": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx207328-IukfCTafnp3u.jpg"
+  },
+  {
+   "section": "upcoming",
+   "group": "Winter 2027",
+   "title": "The Fledgling Demon Lord's Starter Shop",
+   "img": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx213497-bi5uWSWWtGmH.jpg"
+  },
+  {
+   "section": "upcoming",
+   "group": "Winter 2027",
+   "title": "The Guy She Was Interested In Wasn’t a Guy at All",
+   "img": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx186822-B2zr3LYps5Zh.png"
+  },
+  {
+   "section": "upcoming",
+   "group": "Winter 2027",
+   "title": "Welcome to Demon School! Iruma-kun: IruMafia Edition",
+   "img": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx207251-1opGPW7xVHQ8.jpg"
   },
   {
    "section": "upcoming",
@@ -565,41 +680,8 @@
    "section": "upcoming",
    "group": "Winter 2027",
    "note": "Not confirmed",
-   "title": "I Got a Cheat Skill in Another World and Became Unrivaled in The Real World, Too Season 2",
-   "img": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx209980-CTTwiweBKBS2.png"
-  },
-  {
-   "section": "upcoming",
-   "group": "Winter 2027",
-   "note": "Not confirmed",
-   "title": "MARRIAGETOXIN Season 2"
-  },
-  {
-   "section": "upcoming",
-   "group": "Winter 2027",
-   "note": "Not confirmed",
-   "title": "Medaka Kuroiwa is Impervious to My Charms Season 2",
-   "img": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx188892-Ri32v0CZDL3z.png"
-  },
-  {
-   "section": "upcoming",
-   "group": "Winter 2027",
-   "note": "Not confirmed",
    "title": "One-Punch Man Season 3 Part 2",
    "img": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx204747-INMrngH10Kwq.png"
-  },
-  {
-   "section": "upcoming",
-   "group": "Winter 2027",
-   "note": "Not confirmed",
-   "title": "Shangri-La Frontier Season 3",
-   "img": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx189323-gHXhqIOBUY8F.jpg"
-  },
-  {
-   "section": "upcoming",
-   "group": "Winter 2027",
-   "note": "Not confirmed",
-   "title": "Spice and Wolf: MERCHANT MEETS THE WISE WOLF Season 2"
   },
   {
    "section": "upcoming",
@@ -612,21 +694,8 @@
    "section": "upcoming",
    "group": "Winter 2027",
    "note": "Not confirmed",
-   "title": "The World's Finest Assassin Gets Reincarnated in Another World as an Aristocrat Season 2"
-  },
-  {
-   "section": "upcoming",
-   "group": "Winter 2027",
-   "note": "Not confirmed",
    "title": "Though I Am an Inept Villainess Part 2",
    "img": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx217070-Muh7Kjw4RQsi.jpg"
-  },
-  {
-   "section": "upcoming",
-   "group": "Winter 2027",
-   "note": "Not confirmed",
-   "title": "Welcome to Demon School! Iruma-kun: IruMafia Edition",
-   "img": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx207251-1opGPW7xVHQ8.jpg"
   },
   {
    "section": "upcoming",
@@ -682,6 +751,15 @@
    "title": "The Apothecary Diaries: The Late Lady's Treasure",
    "img": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx200929-dx3hnftE7K7C.jpg",
    "score": 7.6
+  },
+  {
+   "section": "upcoming",
+   "group": "Movies and releases",
+   "note": "Theatrical release",
+   "date": "April 9, 2027",
+   "title": "ChiiKawa the Movie: The Secret of the Mermaid Island",
+   "img": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx202717-kHDn7BRiP9CR.jpg",
+   "score": 8.1
   },
   {
    "section": "released",
