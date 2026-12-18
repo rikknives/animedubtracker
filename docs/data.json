@@ -1,5 +1,5 @@
 {
- "updated": "December 17, 2026",
+ "updated": "December 18, 2026",
  "items": [
   {
    "section": "airing",
@@ -202,7 +202,7 @@
   {
    "section": "airing",
    "day": "Friday",
-   "ep": "7",
+   "ep": "8",
    "total": "?",
    "title": "Devils' Crest",
    "id": 63045,
@@ -213,7 +213,7 @@
   {
    "section": "airing",
    "day": "Friday",
-   "ep": "8",
+   "ep": "9",
    "total": "12",
    "title": "Firefly Wedding",
    "id": 63293,
@@ -236,7 +236,7 @@
   {
    "section": "airing",
    "day": "Friday",
-   "ep": "9",
+   "ep": "10",
    "total": "12",
    "title": "The Apothecary Diaries Season 3",
    "id": 61987,
@@ -247,7 +247,7 @@
   {
    "section": "airing",
    "day": "Friday",
-   "ep": "11",
+   "ep": "12",
    "total": "13",
    "title": "Tokyo Revengers: War of the Three Titan Arc",
    "id": 59088,
@@ -258,6 +258,7 @@
   {
    "section": "airing",
    "day": "Friday",
+   "note": "Dub paused",
    "ep": "4",
    "total": "12",
    "title": "Tougen Anki: Nikko Kegon Falls Arc",
@@ -468,7 +469,7 @@
   {
    "section": "upcoming",
    "group": "Fall 2026",
-   "date": "December 18, 2026",
+   "date": "December 19, 2026",
    "title": "My Girlfriend's Friend",
    "img": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx211877-yWQ2r7XmWvG6.jpg",
    "score": 4.8
