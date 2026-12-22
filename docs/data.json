@@ -1,11 +1,11 @@
 {
- "updated": "December 20, 2026",
+ "updated": "December 21, 2026",
  "items": [
   {
    "section": "airing",
    "day": "Monday",
-   "ep": "6",
-   "total": "?",
+   "ep": "7",
+   "total": "10",
    "title": "PSYREN",
    "id": 63098,
    "url": "https://myanimelist.net/anime/63098/Psyren",
@@ -304,7 +304,7 @@
    "section": "airing",
    "day": "Saturday",
    "ep": "10",
-   "total": "?",
+   "total": "??",
    "title": "Black Clover Season 2",
    "id": 61967,
    "url": "https://myanimelist.net/anime/61967/Black_Clover_2nd_Season",
@@ -354,17 +354,6 @@
    "url": "https://myanimelist.net/anime/64131/Kanojo_no_Tomodachi",
    "img": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx211877-yWQ2r7XmWvG6.jpg",
    "score": 4.8
-  },
-  {
-   "section": "airing",
-   "day": "Saturday",
-   "ep": "12",
-   "total": "??",
-   "title": "Ranma 1/2 Season 3",
-   "id": 63801,
-   "url": "https://myanimelist.net/anime/63801/Ranma_%C2%BD_2024_3rd_Season",
-   "img": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx209872-RBeVPqwejHFp.jpg",
-   "score": 7.9
   },
   {
    "section": "airing",
@@ -2342,7 +2331,7 @@
   },
   {
    "section": "finished",
-   "studio": "Crunhyroll",
+   "studio": "Crunchyroll",
    "title": "KAIJU GIRL CARAMELISE",
    "id": 63150,
    "url": "https://myanimelist.net/anime/63150/Otome_Kaijuu_Caram%C3%A9liser",
@@ -2591,6 +2580,15 @@
    "url": "https://myanimelist.net/anime/63751/Tank_Chair",
    "img": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx209499-S0sWFrCpft85.jpg",
    "score": 6.1
+  },
+  {
+   "section": "finished",
+   "studio": "Netflix",
+   "title": "Ranma 1/2 Season 3",
+   "id": 63801,
+   "url": "https://myanimelist.net/anime/63801/Ranma_%C2%BD_2024_3rd_Season",
+   "img": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx209872-RBeVPqwejHFp.jpg",
+   "score": 7.9
   }
  ]
 }
