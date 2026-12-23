@@ -1,5 +1,5 @@
 {
- "updated": "December 22, 2026",
+ "updated": "December 23, 2026",
  "items": [
   {
    "section": "airing",
@@ -37,13 +37,12 @@
   {
    "section": "airing",
    "day": "Wednesday",
-   "ep": "11",
-   "total": "12",
-   "title": "A Returner's Magic Should Be Special Season 2",
-   "id": 57612,
-   "url": "https://myanimelist.net/anime/57612/Kikansha_no_Mahou_wa_Tokubetsu_desu_2nd_Season",
-   "img": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx172192-W7P5xEUaxF3y.jpg",
-   "score": 6.9
+   "ep": "1",
+   "total": "8",
+   "title": "Disney Twisted-Wonderland The Animation: Episode of Savanaclaw",
+   "id": 60348,
+   "url": "https://myanimelist.net/anime/60348/Disney_Twisted-Wonderland_The_Animation__Episode_of_Savanaclaw",
+   "img": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx202282-gGj9USPkRIJ6.jpg"
   },
   {
    "section": "airing",
@@ -59,7 +58,7 @@
   {
    "section": "airing",
    "day": "Wednesday",
-   "ep": "5",
+   "ep": "6",
    "total": "25",
    "title": "Nia Liston: The Merciless Maiden",
    "id": 63382,
@@ -70,7 +69,7 @@
   {
    "section": "airing",
    "day": "Wednesday",
-   "ep": "9",
+   "ep": "10",
    "total": "12",
    "title": "Reincarnated as a Sword Season 2",
    "id": 53913,
@@ -92,7 +91,7 @@
   {
    "section": "airing",
    "day": "Wednesday",
-   "ep": "1",
+   "ep": "2",
    "total": "12",
    "title": "TETSURYO! Meet with Tetsudou Musume",
    "id": 62615,
@@ -132,6 +131,17 @@
    "url": "https://myanimelist.net/anime/64084/Sekai_Saikyou_no_Majo_Hajimemashita",
    "img": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx211778-0MXK5HqVFBYH.jpg",
    "score": 7.1
+  },
+  {
+   "section": "airing",
+   "day": "Wednesday",
+   "ep": "1",
+   "total": "23",
+   "title": "Urusei Yatsura Season 2",
+   "id": 54829,
+   "url": "https://myanimelist.net/anime/54829/Urusei_Yatsura_2022_2nd_Season",
+   "img": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx155645-KgJwUznVHfM2.jpg",
+   "score": 7.7
   },
   {
    "section": "airing",
@@ -436,20 +446,8 @@
   {
    "section": "upcoming",
    "group": "Fall 2026",
-   "date": "December 23, 2026",
-   "title": "Urusei Yatsura Season 2"
-  },
-  {
-   "section": "upcoming",
-   "group": "Fall 2026",
    "date": "December 30, 2026",
    "title": "I am Dating a Dark Summoner"
-  },
-  {
-   "section": "upcoming",
-   "group": "Fall 2026",
-   "title": "Disney Twisted-Wonderland The Animation: Episode of Savanaclaw",
-   "img": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx202282-gGj9USPkRIJ6.jpg"
   },
   {
    "section": "upcoming",
@@ -2588,6 +2586,15 @@
    "url": "https://myanimelist.net/anime/63431/Tsuihou_sareta_Cheat_Fuyo_Majutsushi_wa_Kimama_na_Second_Life_wo_Ouka_suru_Ore_wa_Buki_dake_ja_Naku_Arayuru_Mono_ni_Kyouka_Point_wo_Fuyo_Dekiru_shi_Ore_no_Ishi_de_Itsudemo_Kouka_wo_Kaijo_Dekiru_kedo_Nokotta_Hitotachi_Daijoubu",
    "img": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/b207329-6VPeZIDfF4Sr.png",
    "score": 7.3
+  },
+  {
+   "section": "finished",
+   "studio": "Crunchyroll",
+   "title": "A Returner's Magic Should Be Special Season 2",
+   "id": 57612,
+   "url": "https://myanimelist.net/anime/57612/Kikansha_no_Mahou_wa_Tokubetsu_desu_2nd_Season",
+   "img": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx172192-W7P5xEUaxF3y.jpg",
+   "score": 6.9
   }
  ]
 }
