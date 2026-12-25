@@ -1,5 +1,5 @@
 {
- "updated": "December 23, 2026",
+ "updated": "December 24, 2026",
  "items": [
   {
    "section": "airing",
@@ -146,7 +146,7 @@
   {
    "section": "airing",
    "day": "Thursday",
-   "ep": "6",
+   "ep": "7",
    "total": "?",
    "title": "Dragon Ball Super: Beerus",
    "id": 63367,
@@ -157,7 +157,7 @@
   {
    "section": "airing",
    "day": "Thursday",
-   "ep": "6",
+   "ep": "7",
    "total": "12",
    "title": "Ingoku Danchi: Deviant's Apartment Complex",
    "id": 63310,
@@ -186,17 +186,6 @@
    "url": "https://myanimelist.net/anime/64254/Hyouken_no_Majutsushi_ga_Sekai_wo_Suberu_II",
    "img": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx212503-sXBpRZr96c4e.jpg",
    "score": 6.5
-  },
-  {
-   "section": "airing",
-   "day": "Thursday",
-   "ep": "12",
-   "total": "13",
-   "title": "The Ramparts of Ice Season 2",
-   "id": 64534,
-   "url": "https://myanimelist.net/anime/64534/Koori_no_Jouheki_2nd_Season",
-   "img": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx213805-Nokui3uWlIlw.png",
-   "score": 8.4
   },
   {
    "section": "airing",
@@ -303,7 +292,7 @@
    "section": "airing",
    "day": "Saturday",
    "ep": "10",
-   "total": "??",
+   "total": "13",
    "title": "Black Clover Season 2",
    "id": 61967,
    "url": "https://myanimelist.net/anime/61967/Black_Clover_2nd_Season",
@@ -1387,6 +1376,16 @@
    "url": "https://myanimelist.net/anime/64459/Fool_Night",
    "img": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx213457-gN5p1GZjK3zi.jpg",
    "score": 8.2
+  },
+  {
+   "section": "released",
+   "group": "Released",
+   "studio": "Netflix",
+   "title": "GROTESQQQUE",
+   "id": 59217,
+   "url": "https://myanimelist.net/anime/59217/Grotesqqque",
+   "img": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx178972-THp4trZ9uR9b.jpg",
+   "score": 6.8
   },
   {
    "section": "finished",
@@ -2602,6 +2601,15 @@
    "url": "https://myanimelist.net/anime/57612/Kikansha_no_Mahou_wa_Tokubetsu_desu_2nd_Season",
    "img": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx172192-W7P5xEUaxF3y.jpg",
    "score": 6.9
+  },
+  {
+   "section": "finished",
+   "studio": "Netflix",
+   "title": "The Ramparts of Ice Season 2",
+   "id": 64534,
+   "url": "https://myanimelist.net/anime/64534/Koori_no_Jouheki_2nd_Season",
+   "img": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx213805-Nokui3uWlIlw.png",
+   "score": 8.4
   }
  ]
 }
