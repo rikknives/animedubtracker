@@ -1,5 +1,5 @@
 {
- "updated": "December 26, 2026",
+ "updated": "December 27, 2026",
  "items": [
   {
    "section": "airing",
@@ -380,17 +380,6 @@
   {
    "section": "airing",
    "day": "Sunday",
-   "ep": "11",
-   "total": "12",
-   "title": "Blue Box Season 2",
-   "id": 61323,
-   "url": "https://myanimelist.net/anime/61323/Ao_no_Hako_Season_2",
-   "img": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx189123-0secXELIhkIW.jpg",
-   "score": 8.3
-  },
-  {
-   "section": "airing",
-   "day": "Sunday",
    "ep": "9",
    "total": "12",
    "title": "Full Clearing Another World under a Goddess with Zero Believers",
@@ -398,17 +387,6 @@
    "url": "https://myanimelist.net/anime/63292/Shinja_Zero_no_Megami-sama_to_Hajimeru_Isekai_Kouryaku",
    "img": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx205896-ElrV8oVAsuax.jpg",
    "score": 6.5
-  },
-  {
-   "section": "airing",
-   "day": "Sunday",
-   "ep": "12",
-   "total": "13",
-   "title": "Reborn as a Space Mercenary: I Woke Up Piloting the Strongest Starship!",
-   "id": 60948,
-   "url": "https://myanimelist.net/anime/60948/Mezametara_Saikyou_Soubi_to_Uchuusenmochi_Datta_node_Ikkodate_Mezashite_Youhei_toshite_Jiyuu_ni_Ikitai",
-   "img": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx186541-caYpLsLmbCh7.jpg",
-   "score": 6.8
   },
   {
    "section": "upcoming",
@@ -2606,6 +2584,24 @@
    "url": "https://myanimelist.net/anime/62524/Zombie_Sagashitemasu",
    "img": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx199007-8R1HsnflnHJE.jpg",
    "score": 5.8
+  },
+  {
+   "section": "finished",
+   "studio": "Crunchyroll",
+   "title": "Reborn as a Space Mercenary: I Woke Up Piloting the Strongest Starship!",
+   "id": 60948,
+   "url": "https://myanimelist.net/anime/60948/Mezametara_Saikyou_Soubi_to_Uchuusenmochi_Datta_node_Ikkodate_Mezashite_Youhei_toshite_Jiyuu_ni_Ikitai",
+   "img": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx186541-caYpLsLmbCh7.jpg",
+   "score": 6.8
+  },
+  {
+   "section": "finished",
+   "studio": "Netflix",
+   "title": "Blue Box Season 2",
+   "id": 61323,
+   "url": "https://myanimelist.net/anime/61323/Ao_no_Hako_Season_2",
+   "img": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx189123-0secXELIhkIW.jpg",
+   "score": 8.3
   }
  ]
 }
