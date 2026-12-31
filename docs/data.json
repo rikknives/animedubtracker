@@ -1,5 +1,5 @@
 {
- "updated": "December 29, 2026",
+ "updated": "December 30, 2026",
  "items": [
   {
    "section": "airing",
@@ -37,12 +37,23 @@
   {
    "section": "airing",
    "day": "Wednesday",
-   "ep": "1",
+   "ep": "2",
    "total": "8",
    "title": "Disney Twisted-Wonderland The Animation: Episode of Savanaclaw",
    "id": 60348,
    "url": "https://myanimelist.net/anime/60348/Disney_Twisted-Wonderland_The_Animation__Episode_of_Savanaclaw",
    "img": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx202282-gGj9USPkRIJ6.jpg"
+  },
+  {
+   "section": "airing",
+   "day": "Wednesday",
+   "ep": "1",
+   "total": "12",
+   "title": "I am Dating a Dark Summoner",
+   "id": 63509,
+   "url": "https://myanimelist.net/anime/63509/Dark_Summoner_to_Dekiteiru",
+   "img": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx208025-JKvqWNr8rz8l.jpg",
+   "score": 6.6
   },
   {
    "section": "airing",
@@ -58,7 +69,7 @@
   {
    "section": "airing",
    "day": "Wednesday",
-   "ep": "6",
+   "ep": "7",
    "total": "25",
    "title": "Nia Liston: The Merciless Maiden",
    "id": 63382,
@@ -69,7 +80,7 @@
   {
    "section": "airing",
    "day": "Wednesday",
-   "ep": "10",
+   "ep": "11",
    "total": "12",
    "title": "Reincarnated as a Sword Season 2",
    "id": 53913,
@@ -91,7 +102,7 @@
   {
    "section": "airing",
    "day": "Wednesday",
-   "ep": "2",
+   "ep": "3",
    "total": "12",
    "title": "TETSURYO! Meet with Tetsudou Musume",
    "id": 62615,
@@ -135,7 +146,7 @@
   {
    "section": "airing",
    "day": "Wednesday",
-   "ep": "1",
+   "ep": "2",
    "total": "23",
    "title": "Urusei Yatsura Season 2",
    "id": 54829,
@@ -387,12 +398,6 @@
    "url": "https://myanimelist.net/anime/63292/Shinja_Zero_no_Megami-sama_to_Hajimeru_Isekai_Kouryaku",
    "img": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx205896-ElrV8oVAsuax.jpg",
    "score": 6.5
-  },
-  {
-   "section": "upcoming",
-   "group": "Fall 2026",
-   "date": "December 30, 2026",
-   "title": "I am Dating a Dark Summoner"
   },
   {
    "section": "upcoming",
